@@ -1,0 +1,6 @@
+revisar o resumo, palavras chaves, abstract, rever os dados da introducao
+nesjs n consta nas referencias, dados obrigatorios cenario alternativo verificar uc002
+uc004 4 cenario principal verificar possibilidade de cenario alternativo, uc007a diagrama de casos de uso, mer, scripts do select
+manual do usuario,  
+GANDRA, Alana. Economia criativa vai gerar 1 milhão de empregos até 2030. Agência Brasil, 2023. Disponível em: https://agenciabrasil.ebc.com.br/economia/noticia/2023-09/economia-criativa-vaigerar-mais-1-milhao-de-empregos-ate-2030 . Acessado em: 05 de abril de 2026.  
+acrescentar os dados do guerra apud
